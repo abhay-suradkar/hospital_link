@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Services | Metangle Hospital</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="mobile-header">
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    <span class="mobile-title">Metangle Hospital</span>
+</header>
+
+<div class="layout">
+
+    <aside class="sidebar" id="sidebar">
+        <div class="logo-container">
+            <img src="images/logo.png" class="logo-img">
+            <div class="logo-text">Metangle Hospital</div>
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html" class="active">Services</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </aside>
+
+    <div class="overlay" id="overlay" onclick="toggleMenu()"></div>
+
+    <main class="content">
+
+        <section class="section">
+            <h2>Our Services</h2>
+            <ul class="services-list">
+                <li>Piles (Hemorrhoids) Treatment</li>
+                <li>Fistula-in-Ano Treatment</li>
+                <li>Fissure Treatment</li>
+                <li>Ksharasutra Therapy</li>
+                <li>Injection Therapy for Piles</li>
+                <li>Stapler Surgery</li>
+                <li>Video Proctoscopy</li>
+                <li>Abscess, Cyst & Chronic Wounds</li>
+                <li>Digestive Disorders</li>
+                <li>Diabetes & Hypertension Management</li>
+                <li>Blood Disorders Diagnosis & Treatment</li>
+            </ul>
+        </section>
+
+    </main>
+</div>
+
+<script>
+function toggleMenu() {
+    document.getElementById("sidebar").classList.toggle("open");
+    document.getElementById("overlay").classList.toggle("show");
+}
+</script>
+
+</body>
+</html>

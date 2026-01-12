@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Metangle Hospital</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="mobile-header">
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+    <div class="mobile-logo">
+        <img src="images/logo.png" alt="Metangle Hospital Logo">
+        <span>Metangle Hospital</span>
+    </div>
+</header>
+
+
+<div class="layout">
+
+    <aside class="sidebar" id="sidebar">
+        <div class="logo-container">
+            <img src="images/logo.png" class="logo-img">
+            <div class="logo-text">Metangle Hospital</div>
+        </div>
+        <nav>
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </aside>
+
+    <div class="overlay" id="overlay" onclick="toggleMenu()"></div>
+
+    <main class="content">
+        <section class="hero">
+            <div class="hero-text">
+                <h1>Trusted Ayurvedic Care for Piles, Fistula & Fissure</h1>
+                <p>
+                    Advanced Ayurvedic and Ksharasutra treatment with experienced doctors.
+                </p>
+                <a href="contact.html" class="btn">Book Appointment</a>
+            </div>
+            <div class="hero-image">
+                <img src="images/banner_img-scaled.png">
+            </div>
+        </section>
+    </main>
+</div>
+
+<script>
+function toggleMenu() {
+    sidebar.classList.toggle("open");
+    overlay.classList.toggle("show");
+}
+</script>
+
+</body>
+</html>
